@@ -1,0 +1,8 @@
+{
+  "name": "insulin-pump-firmware-demo",
+  "version": "2.3.0",
+  "private": true,
+  "description": "Fictional insulin pump control logic used as sample data. Not a medical device.",
+  "type": "module",
+  "scripts": { "test": "node --test" }
+}
